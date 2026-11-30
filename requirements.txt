@@ -1,0 +1,8 @@
+# Python 3.11. Use one OpenCV distribution, which supplies the cv2 module.
+torch>=2.5,<3
+mediapipe==1.2.3
+opencv-contrib-python==4.14.0.94
+numpy==2.4.6
+pandas>=2.2,<3
+matplotlib>=3.9,<4
+jupyterlab>=4.4,<5

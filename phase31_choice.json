@@ -1,0 +1,7 @@
+{
+  "configuration": "wrist_gated_retry",
+  "trim": true,
+  "selection_splits": ["train", "val"],
+  "paired_clips_per_split": 24,
+  "selection_reason": "Preserve the default full-frame VIDEO detector. For an empty result, retry a centered crop in IMAGE mode and accept only a detection near the visible same-side pose wrist. The wrist gate removed a neck false positive seen in the unrestricted retry audit. Trim conservatively based on source motion so that the fixed frame budget gives more coverage to signing without removing internal holds."
+}
